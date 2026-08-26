@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BloomFit（ブルームフィット）| 親しみやすさNo.1 完全個室パーソナルジム</title>
+  <meta name="description" content="もう無理な制限で傷つかない。完全個室・手ぶらで通えるパーソナルジムBloomFit。科学的データと骨格オーダーメイド指導で、一生リバウンドしない美しいカラダへ。無料カウンセリング受付中！">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;800;900&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Fixed Header Container -->
+  <header class="header-fixed">
+    <!-- Top Announcement Bar -->
+    <div class="announcement-bar">
+      <span><span class="open-highlight-text">🎉 新規OPEN！</span>【グランドオープン記念】毎月先着10名様 無料体験＆入会金0円キャンペーン！</span>
+      <span class="countdown-timer" id="countdown-timer-display">残り 5日 12:00:00</span>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+      <div class="container">
+        <a href="#" class="logo">
+          🌿 Bloom<span>Fit</span>
+        </a>
+        <ul class="nav-links">
+          <li><a href="#result" class="nav-link">コンセプト</a></li>
+          <li><a href="#letter" class="nav-link">想い</a></li>
+          <li><a href="#proof" class="nav-link">特徴・メリット</a></li>
+          <li><a href="#trust" class="nav-link">信頼・実績</a></li>
+          <li><a href="#reassurance" class="nav-link">ビフォーアフター</a></li>
+          <li><a href="#faq" class="nav-link">よくある質問</a></li>
+        </ul>
+        <button class="btn btn-primary nav-cta js-open-modal">
+          無料カウンセリング予約
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ==========================================================================
+       ① 結果 SECTION (Hero, Concept, Sales Letter)
+       ========================================================================== -->
+  <section class="hero" id="result">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-text-content">
+          <div class="hero-tag-group" style="display: flex; gap: 14px; align-items: center; margin-bottom: 24px; flex-wrap: wrap;">
+            <div class="open-badge-giant">
+              <span>新規OPEN！GRAND OPEN</span>
+            </div>
+            <div class="hero-tag" style="margin-bottom: 0;">
+              <span>✨ 初心者・運動嫌い歓迎</span>
+            </div>
+          </div>
+          <h1 class="hero-title">
+            もう、無理な制限で傷つかない。<br>
+            <span class="highlight-box">あなたらしく美しく花開く</span><br>
+            ボディメイク体験。
+          </h1>
+          <p class="hero-subtitle">
+            「厳しい食事制限」「辛い運動」はもう終わり。<br>
+            食べて痩せる栄養学 × 骨格オーダーメイド指導で、3年後もずーっとスキな自分でいられるカラダを手に入れませんか？
+          </p>
+          <div class="hero-cta-wrapper">
+            <button class="btn btn-primary btn-pulse js-open-modal" id="hero-cta-btn">
+              <span>🎁 手ぶらで体験！無料カウンセリングを予約する</span>
+            </button>
+            <div class="hero-guarantee-tag">
+              <span>🔒 30日間全額返金保証付き</span> • <span>完全個室プライベート空間</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-image-wrapper">
+          <div class="hero-image-card">
+            <img src="images/hero_gym.png" alt="パーソナルジムBloomFitでの楽しく快適なトレーニング風景">
+            <div class="floating-badge badge-top-left">
+              <div class="badge-icon">👑</div>
+              <div class="badge-text">
+                <strong>顧客満足度 99.1%</strong>
+                <span>親しみやすさ高評価</span>
+              </div>
+            </div>
+            <div class="floating-badge badge-bottom-right">
+              <div class="badge-icon">🏃‍♀️</div>
+              <div class="badge-text">
+                <strong>リバウンド軽減率 96.2%</strong>
+                <span>一生モノの食事習慣</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Concept Cards -->
+      <div class="concept-section reveal">
+        <div class="section-header">
+          <span class="section-subtitle">OUR CONCEPT</span>
+          <h2 class="section-title">BloomFitが約束する「新しいジムのカタチ」</h2>
+          <p class="section-description">ただ体重を落とすだけでなく、あなたの心と生活まで明るく輝かせる3つの約束。</p>
+        </div>
+        <div class="concept-grid">
+          <div class="concept-card">
+            <div class="concept-card-number">01</div>
+            <h3 class="concept-card-title">否定しない優しさ</h3>
+            <p>過去の失敗や体型の悩みを絶対に笑いません。あなたのペースに全力で寄り添います。</p>
+          </div>
+          <div class="concept-card">
+            <div class="concept-card-number">02</div>
+            <h3 class="concept-card-title">しっかり食べる健康美</h3>
+            <p>お米やパスタもOK！極端な炭水化物抜きではなく、リバウンドしない食事習慣を伝授。</p>
+          </div>
+          <div class="concept-card">
+            <div class="concept-card-number">03</div>
+            <h3 class="concept-card-title">通うのが楽しみになる空間</h3>
+            <p>ウェアも靴も手ぶらでOK。カフェのように居心地の良い個室空間をご用意しました。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sales Letter Section -->
+  <section class="sales-letter-section reveal" id="letter">
+    <div class="container">
+      <div class="letter-paper">
+        <div class="letter-header">
+          <h2 class="letter-trouble-title">こんな悩みないですか？</h2>
+          <h3>「またダメだった…」と自分を責めていませんか？</h3>
+        </div>
+        <div class="letter-content">
+          <p>
+            はじめまして。BloomFit代表トレーナーのケンジです。<br>
+            当サロンのホームページをご覧いただき、本当にありがとうございます。
+          </p>
+          <p>
+            突然ですが、あなたはこれまでこんな経験はありませんでしたか？
+          </p>
+          <ul style="margin-left: 20px; margin-bottom: 20px; line-height: 2;">
+            <li>・SNSで流行りの極端な食事制限をして、反動で過食してしまった…</li>
+            <li>・大手の厳しいジムに通ってみたけれど、トレーニングが怖くて途中で挫折した…</li>
+            <li>・一度は痩せたものの、ジムをやめた途端に以前より太ってしまった…</li>
+          </ul>
+          <p>
+            もし心当たりがあっても、<strong>どうかご自分を責めないでください。悪いのはあなたの意志の強さではありません。</strong>「あなたに合っていない過剰なアプローチ」だっただけなのです。
+          </p>
+          <div class="letter-highlight-box">
+            「体型が変わると、鏡を見るのが好きになる。着たい服が着られるようになり、明日のお出かけが楽しみになる。」<br>
+            本当のボディメイクとは、自分をもっと好きになるための、ワクワクする体験であるべきだと私たちは考えています。
+          </div>
+          <p>
+            BloomFitは、「厳しい・怖い・辛い」パーソナルジムのイメージを一切なくしました。<br>
+            解剖学に基づいた安全な運動と、日常に取り入れやすい美味しい栄養指導。そして何より、あなたの「できた！」を一緒に喜ぶ温かいトレーナーが待っています。
+          </p>
+          <p>
+            今度こそ、最後のダイエットにしませんか？あなたとお会いできる日を、心から楽しみにしています。
+          </p>
+        </div>
+        <div class="letter-signature">
+          <img src="images/trainer_profile.png" alt="代表トレーナー ケンジ">
+          <div class="letter-signature-info">
+            <strong>代表トレーナー ケンジ</strong>
+            <span>BloomFit 創業者 / NESTA認定パーソナルトレーナー</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==========================================================================
+       ② 実証 SECTION (Proof - Benefits, Features, Interactive Simulator)
+       ========================================================================== -->
+  <section class="section reveal" id="proof">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">WHY CHOOSE US</span>
+        <h2 class="section-title">BloomFitが選ばれる「実証された3つの強み」</h2>
+        <p class="section-description">根性論ではなく、科学とお客様目線に立った納得のサポート体制。</p>
+      </div>
+
+      <div class="features-grid">
+        <!-- Feature 1 -->
+        <div class="feature-card">
+          <div class="feature-tag">FEATURE 01</div>
+          <div class="feature-icon-wrapper">🧘‍♀️</div>
+          <h3 class="feature-title">骨格オーダーメイドプログラム</h3>
+          <p class="feature-desc">
+            人それぞれ骨格や姿勢のクセは異なります。最新の姿勢アナライザーで歪みを分析し、あなたのお尻やウエストラインに最速で効く運動メニューをカスタマイズ設計します。
+          </p>
+        </div>
+        <!-- Feature 2 -->
+        <div class="feature-card">
+          <div class="feature-tag">FEATURE 02</div>
+          <div class="feature-icon-wrapper">🥗</div>
+          <h3 class="feature-title">食べて痩せる一生モノの栄養指導</h3>
+          <p class="feature-desc">
+            「糖質完全オフ」はリバウンドの元！LINEで写真を送るだけで、管理栄養士監修の「お腹いっぱい食べて代謝を上げる食事プラン」を優しくフィードバックします。
+          </p>
+        </div>
+        <!-- Feature 3 -->
+        <div class="feature-card">
+          <div class="feature-tag">FEATURE 03</div>
+          <div class="feature-icon-wrapper">🎒</div>
+          <h3 class="feature-title">完全手ぶらでOK！快適な個室空間</h3>
+          <p class="feature-desc">
+            ウェア・タオル・シューズのレンタル、高級アメニティ完備シャワー、運動後の極上プロテインがすべて無料！お仕事帰りやお買い物ついでに手ぶらで通っていただけます。
+          </p>
+        </div>
+      </div>
+
+      <!-- Meal Showcase -->
+      <div class="meal-showcase reveal">
+        <img src="images/healthy_meal.png" alt="美味しくバランスの取れた健康的な食事例" class="meal-showcase-img">
+        <div class="meal-showcase-content">
+          <span class="accent-badge">🍽️ 実際に食べるお食事の例</span>
+          <h3 class="meal-showcase-title">「我慢」ではなく「満たす」食事改善</h3>
+          <p style="color: var(--text-muted); line-height: 1.8; margin-bottom: 20px;">
+            良質なタンパク質・アボカドやキヌアなどのヘルシーな脂質・玄米や焼き芋などの良質な炭水化物をバランスよく摂ることで、空腹感を感じずに自然と体脂肪を燃やせるカラダを作ります。
+          </p>
+          <ul style="color: var(--primary); font-weight: 700; line-height: 2;">
+            <li>✓ 毎日のLINEアドバイスで迷わない！</li>
+            <li>✓ コンビニ飯や外食時の選び方もバッチリ伝授</li>
+            <li>✓ 週1回の「チートデイ（ご褒美日）」も設定OK</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Calorie & Target Simulator Widget -->
+      <div class="simulator-section reveal">
+        <div class="simulator-header">
+          <span class="accent-badge" style="background: rgba(255,255,255,0.2); color: #FFF;">🧮 簡単シミュレーター</span>
+          <h3>あなたの理想ボディ達成シミュレーション</h3>
+          <p style="opacity: 0.85; font-size: 0.95rem;">現在の体重と目標を入力して、必要な期間とカロリーの目安をチェックしてみましょう！</p>
+        </div>
+
+        <form id="simulator-form" class="simulator-form" onsubmit="event.preventDefault();">
+          <div class="form-group">
+            <label for="sim-current-weight">現在の体重 (kg)</label>
+            <input type="number" id="sim-current-weight" class="form-control" value="62" min="30" max="200">
+          </div>
+          <div class="form-group">
+            <label for="sim-target-weight">目標の体重 (kg)</label>
+            <input type="number" id="sim-target-weight" class="form-control" value="53" min="30" max="200">
+          </div>
+          <div class="form-group">
+            <label for="sim-duration">目標達成の希望期間</label>
+            <select id="sim-duration" class="form-control">
+              <option value="2">2ヶ月コース（標準・おすすめ）</option>
+              <option value="3">3ヶ月コース（じっくり確実に）</option>
+              <option value="1">1ヶ月スピードコース</option>
+            </select>
+          </div>
+        </form>
+
+        <div class="simulator-result-box">
+          <div class="result-item">
+            <div class="result-item-lbl">目標減量幅</div>
+            <div class="result-item-val" id="res-loss-kg">-9.0 kg</div>
+          </div>
+          <div class="result-item">
+            <div class="result-item-lbl">推奨1日摂取カロリー目安</div>
+            <div class="result-item-val" id="res-daily-calorie">約 1350 kcal/日</div>
+          </div>
+          <div class="result-item">
+            <div class="result-item-lbl">BloomFitでの過去達成率</div>
+            <div class="result-item-val" id="res-success-rate">98.4% (高確率達成)</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==========================================================================
+       ③ 信頼 SECTION (Trust - Data, Media, Experts)
+       ========================================================================== -->
+  <section class="section trust-section reveal" id="trust">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">SCIENTIFIC DATA & EVIDENCE</span>
+        <h2 class="section-title">データと実績が証明する「高い信頼性」</h2>
+        <p class="section-description">感情論だけでなく、数値と客観的なデータに基づいた指導を提供します。</p>
+      </div>
+
+      <!-- Data Stats -->
+      <div class="data-stats-grid">
+        <div class="stat-card">
+          <div class="stat-number">98.4<span>%</span></div>
+          <div class="stat-label">目標体重達成率</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">96.2<span>%</span></div>
+          <div class="stat-label">リバウンドなし率（1年後追跡）</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">-8.2<span>kg</span></div>
+          <div class="stat-label">受講生の平均減量実績（2ヶ月）</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">99.1<span>%</span></div>
+          <div class="stat-label">トレーナー接客満足度</div>
+        </div>
+      </div>
+
+      <!-- Media Feature Banner -->
+      <div class="media-banner">
+        <img src="images/media_magazine.png" alt="有名女性誌やメディアでの掲載実績">
+        <div class="media-text">
+          <span class="accent-badge" style="margin-bottom: 12px;">📰 メディア掲載多数</span>
+          <h4>有名女性誌・ヘルスケアメディアで話題！</h4>
+          <p style="color: var(--text-muted); line-height: 1.8;">
+            「挫折させない優しいパーソナルジム」「骨格診断に基づいた美脚・美尻メソッド」として、多数のライフスタイル誌や健康Webメディアに特集されました。
+          </p>
+        </div>
+      </div>
+
+      <!-- Doctor / Expert Endorsement -->
+      <div class="expert-card">
+        <div>
+          <span class="expert-badge">👨‍⚕️ 専門医・管理栄養士の推奨コメント</span>
+          <p class="expert-comment">
+            「BloomFitのメソッドは、極端なカロリー制限による筋肉量の低下を防ぎ、基礎代謝を維持しながら健康的に脂肪を燃焼させる予防医学に基づいた非常に理にかなったプログラムです。運動初心者にも安全でお勧めできます。」
+          </p>
+          <div style="font-weight: 700; color: var(--primary); margin-top: 12px; font-size: 0.9rem;">
+            ー 予防医学専門医・内科医 山本 裕介 先生
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==========================================================================
+       ④ 安心 SECTION (Reassurance - Before/After, Reviews, Refund, Trainer, FAQ, Pricing)
+       ========================================================================== -->
+  <section class="section reveal" id="reassurance">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">REAL RESULTS & REVIEWS</span>
+        <h2 class="section-title">喜びのお声と安心のサポート体制</h2>
+        <p class="section-description">実際に通われた受講生の変化と、不安をゼロにする充実の保証制度。</p>
+      </div>
+
+      <!-- Interactive Before / After -->
+      <div class="ba-container">
+        <div class="ba-tabs">
+          <button class="ba-tab-btn active" data-target="woman30">30代女性 (主婦・A様)</button>
+          <button class="ba-tab-btn" data-target="man40">40代男性 (会社員・B様)</button>
+          <button class="ba-tab-btn" data-target="woman50">50代女性 (パート・C様)</button>
+        </div>
+
+        <div class="ba-content-grid">
+          <div class="ba-image-box">
+            <img src="images/before_after_women.png" alt="ビフォーアフター実績画像" id="ba-main-img">
+          </div>
+          <div class="ba-details">
+            <span class="accent-badge" style="margin-bottom: 12px;">🌟 ビフォーアフター事例</span>
+            <h4 id="ba-detail-title">30代女性 A様「自己流の糖質制限でリバウンドを繰り返していた私が…」</h4>
+            <p id="ba-detail-desc" style="color: var(--text-muted); line-height: 1.8;">
+              過去に何度も極端な食事制限で体重を落としてはリバウンドしていました。BloomFitで3食しっかりお米も食べながら骨格に合わせたトレーニングを継続。ウエストがキュッと引き締まり、着たかった洋服が自信を持って着られるようになりました！
+            </p>
+            <div class="ba-metrics">
+              <div class="ba-metric-chip">
+                <strong id="ba-metric-weight">-8.4 kg</strong>
+                <span>体重変化</span>
+              </div>
+              <div class="ba-metric-chip">
+                <strong id="ba-metric-fat">-7.2 %</strong>
+                <span>体脂肪率</span>
+              </div>
+              <div class="ba-metric-chip">
+                <strong id="ba-metric-period">2ヶ月</strong>
+                <span>通い期間</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Reviews Cards Grid -->
+      <div class="reviews-grid" style="margin-top: 60px;">
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <h4 class="review-title">「運動嫌いな私でも楽しく通えています！」</h4>
+          <p class="review-body">
+            ジムに行く前は緊張していましたが、トレーナーさんがとにかく優しくて毎回褒めてくれるのでやる気が上がります！身体の変化も目に見えて分かるので、毎週通うのが楽しみです。
+          </p>
+          <div class="review-user">
+            <span>👩 K.S様 (32歳・OL)</span> • <span>2ヶ月コース受講</span>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <h4 class="review-title">「手ぶらで通えるから仕事帰りに最適」</h4>
+          <p class="review-body">
+            靴も服も全部用意されているので、本当に手ぶらで気軽に行けるのが最高です。シャワーとプロテインもついてこの価格はかなりコスパが良いと思います！
+          </p>
+          <div class="review-user">
+            <span>👨 T.M様 (41歳・営業)</span> • <span>3ヶ月コース受講</span>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <h4 class="review-title">「一生モノの食事の知識が身につきました」</h4>
+          <p class="review-body">
+            以前のジムでは糖質制限が辛くて挫折しましたが、ここではお米を食べながら健康的にお肉や魚を選ぶ方法を教えてもらいました。卒業した今も体重をキープできています！
+          </p>
+          <div class="review-user">
+            <span>👩 M.Y様 (48歳・主婦)</span> • <span>2ヶ月コース受講</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Money-Back Guarantee Banner -->
+      <div class="guarantee-banner reveal">
+        <div class="guarantee-icon">🛡️</div>
+        <h3 class="guarantee-title">【安心の約束】30日間 全額返金保証制度</h3>
+        <p class="guarantee-desc">
+          BloomFitでは、プログラムにご納得いただけない場合や、万が一結果が出なかった場合には、開始から30日以内であれば受講料を全額返金させていただきます。あなたの挑戦を全力で後押しいたします。
+        </p>
+      </div>
+
+      <!-- Trainer Profile Box -->
+      <div class="trainer-box reveal">
+        <img src="images/trainer_profile.png" alt="代表トレーナー ケンジ" class="trainer-img">
+        <div>
+          <span class="accent-badge" style="margin-bottom: 8px;">👋 代表トレーナー紹介</span>
+          <h3 class="trainer-name-title">ケンジ (Kenji)</h3>
+          <span class="trainer-role">BloomFit 代表ヘッドトレーナー / 姿勢改善スペシャリスト</span>
+          <p class="trainer-bio">
+            大手パーソナルジムで500名以上のボディメイクを指導したのち、「もっと一人ひとりに優しく寄り添う場所を作りたい」という想いからBloomFitを設立。<br>
+            無理な追い込みや厳しい指導は一切行わず、「褒めて伸びる」「楽しく続く」トレーニングで、延べ1,200名以上の体型のお悩みを解決してきました。
+          </p>
+          <div style="font-size: 0.875rem; color: var(--text-muted); font-weight: 700;">
+            【保有資格】 NESTA-PFT認定ファンクショナルトレーナー / 一般社団法人分子整合医学美容食育協会 ファスティングマイスター
+          </div>
+        </div>
+      </div>
+
+      <!-- FAQ Accordion -->
+      <div class="faq-accordion reveal" id="faq" style="margin-top: 70px;">
+        <div class="section-header">
+          <span class="section-subtitle">FAQ</span>
+          <h2 class="section-title">よくあるご質問</h2>
+          <p class="section-description">疑問や不安な点は事前にチェック！</p>
+        </div>
+
+        <div class="faq-item active">
+          <div class="faq-question">Q. 運動が全く得意ではない初心者でも大丈夫ですか？</div>
+          <div class="faq-answer">
+            はい、大歓迎です！BloomFitに通われるお客様の約8割がトレーニング初心者やジム未経験者の方です。体力や柔軟性に合わせて難易度を段階的に調整しますのでご安心ください。
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">Q. 本当に手ぶらで行っても大丈夫ですか？</div>
+          <div class="faq-answer">
+            はい、大丈夫です！ウェア上下一式、靴下、トレーニングシューズ、タオル、ウォーターサーバー、シャンプー類、ドライヤー、運動後のプロテインまで全て無料提供しております。
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">Q. 厳しい食事制限はありますか？</div>
+          <div class="faq-answer">
+            極端な糖質抜きや断食のような厳しい制限は一切行いません。3食しっかり食べながら、必要な栄養素を選んで食べる「リバウンドしない健康的な食習慣」をサポートします。
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">Q. カウンセリングに行ったら無理な勧誘をされませんか？</div>
+          <div class="faq-answer">
+             BloomFitでは強引な勧誘や後日のお電話等は一切行いません。まずはあなたの悩みをお聞きし、最適なプランをご提案させていただきます。ご納得いただいた場合のみご入会ください。
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       Final CTA Section
+       ========================================================================== -->
+  <section class="final-cta">
+    <div class="container">
+      <div class="final-cta-box">
+        <span class="accent-badge" style="background: rgba(255,255,255,0.2); color: #FFF; margin-bottom: 16px;">
+          🎉 今月限定 先着10名様キャンペーン
+        </span>
+        <h2 class="final-cta-title">
+          「変わりたい」と思った今が、<br>
+          あなたが一番若くて魅力的な瞬間です。
+        </h2>
+        <p style="font-size: 1.1rem; opacity: 0.9; margin-bottom: 36px;">
+          まずは手ぶらで気軽にお越しください。<br>
+          専任トレーナーがあなたの身体のお悩みをじっくりお聞きします。
+        </p>
+
+        <div style="background: rgba(255,255,255,0.1); padding: 24px; border-radius: var(--radius-md); max-width: 500px; margin: 0 auto 36px; border: 1px dashed rgba(255,255,255,0.3);">
+          <div style="font-weight: 800; font-size: 1.2rem; color: var(--accent);">
+            通常 入会金 33,000円 → <span style="font-size: 1.6rem; text-decoration: underline;">今だけ 0円！</span>
+          </div>
+          <div style="font-size: 0.9rem; margin-top: 4px;">＋ 体験カウンセリング 60分 無料</div>
+        </div>
+
+        <button class="btn btn-primary btn-pulse js-open-modal" style="padding: 22px 48px; font-size: 1.25rem;">
+          <span>🎁 無料体験・カウンセリングに申し込む</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p style="margin-bottom: 8px; font-weight: 800; font-size: 1.1rem; color: #FFF;">BloomFit Personal Body Make Studio</p>
+      <p>〒150-0001 東京都渋谷区神宮前1-2-3 BloomFit Building 3F / Tel: 03-1234-5678</p>
+      <p style="margin-top: 20px; font-size: 0.75rem; opacity: 0.6;">&copy; 2026 BloomFit All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Reservation Modal Window -->
+  <div class="modal-backdrop" id="reservation-modal">
+    <div class="modal-card">
+      <button class="modal-close" id="modal-close-btn">&times;</button>
+      <h3 class="modal-title">🌿 無料体験カウンセリング予約</h3>
+      <p class="modal-desc">たった60秒で完了！希望日時を入力してください。</p>
+
+      <form id="modal-reservation-form">
+        <div class="modal-form-group">
+          <label for="m-name">お名前 <span style="color:red;">*</span></label>
+          <input type="text" id="m-name" class="modal-form-input" placeholder="例）山田 太郎" required>
+        </div>
+
+        <div class="modal-form-group">
+          <label for="m-email">メールアドレス <span style="color:red;">*</span></label>
+          <input type="email" id="m-email" class="modal-form-input" placeholder="例）example@email.com" required>
+        </div>
+
+        <div class="modal-form-group">
+          <label for="m-phone">お電話番号 <span style="color:red;">*</span></label>
+          <input type="tel" id="m-phone" class="modal-form-input" placeholder="例）090-1234-5678" required>
+        </div>
+
+        <div class="modal-form-group">
+          <label for="m-date">ご希望の日時 <span style="color:red;">*</span></label>
+          <input type="datetime-local" id="m-date" class="modal-form-input" required>
+        </div>
+
+        <div class="modal-form-group">
+          <label for="m-goal">一番解決したいお悩み・目標</label>
+          <select id="m-goal" class="modal-form-input">
+            <option value="diet">とにかく体重・体脂肪を落としたい</option>
+            <option value="posture">ぽっこりお腹・姿勢・ぽっこり解消</option>
+            <option value="rebound">過去にリバウンド経験があり、今回は定着させたい</option>
+            <option value="health">運動不足解消・健康維持</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 12px;">
+          送信して無料予約を確定する
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
